@@ -1,0 +1,93 @@
+{
+  "label": {
+    "simple": true
+  },
+  "description": {
+    "simple": true
+  },
+  "hasActivationRequired": {
+    "simple": true
+  },
+  "license": {
+    "simple": true
+  },
+  "userLicense": {
+    "simple": true
+  },
+  "agentAccesses": {
+    "key": "agentName",
+    "values": ["enabled"]
+  },
+  "applicationVisibilities": {
+    "key": "application",
+    "values": ["visible"]
+  },
+  "classAccesses": {
+    "key": "apexClass",
+    "values": ["enabled"]
+  },
+  "customMetadataTypeAccesses": {
+    "key": "name",
+    "values": ["enabled"]
+  },
+  "customPermissions": {
+    "key": "name",
+    "values": ["enabled"]
+  },
+  "customSettingAccesses": {
+    "key": "name",
+    "values": ["enabled"]
+  },
+  "emailRoutingAddressAccesses": {
+    "key": "name",
+    "values": ["enabled"]
+  },
+  "externalCredentialPrincipalAccesses": {
+    "key": "externalCredentialPrincipal",
+    "values": ["enabled"]
+  },
+  "externalDataSourceAccesses": {
+    "key": "externalDataSource",
+    "values": ["enabled"]
+  },
+  "fieldPermissions": {
+    "key": "field",
+    "values": ["readable", "editable"]
+  },
+  "flowAccesses": {
+    "key": "flow",
+    "values": ["enabled"]
+  },
+  "objectPermissions": {
+    "key": "object",
+    "values": [
+      "allowRead",
+      "allowCreate",
+      "allowEdit",
+      "allowDelete",
+      "viewAllRecords",
+      "viewAllFields",
+      "modifyAllRecords"
+    ]
+  },
+  "pageAccesses": {
+    "key": "apexPage",
+    "values": ["enabled"]
+  },
+  "recordTypeVisibilities": {
+    "key": "recordType",
+    "values": ["visible"]
+  },
+  "ServicePresenceStatusAccesses": {
+    "key": "servicePresenceStatus",
+    "values": ["enabled"]
+  },
+  "tabSettings": {
+    "key": "tab",
+    "values": ["visibility"]
+  },
+  "userPermissions": {
+    "key": "name",
+    "values": ["enabled"]
+  }
+}
